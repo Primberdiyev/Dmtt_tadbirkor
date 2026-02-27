@@ -1,0 +1,25 @@
+{
+  "dart.flutterSdkPath": ".fvm/versions/3.29.3",
+  "dart.lineLength": 80,
+  "[dart]": {
+    "editor.rulers": [
+      80
+    ]
+  },
+  "cSpell.words": [
+    "Berrya",
+    "codegen",
+    "customerbg",
+    "Debouncer",
+    "Dmtt",
+    "genone",
+    "minebg",
+    "pantone",
+    "prefs",
+    "Pubspec",
+    "Schyler",
+    "screenutil",
+    "spinkit",
+    "добавить"
+  ]
+}

@@ -1,0 +1,100 @@
+name: common_base
+description: "A new Flutter package project."
+version: 0.0.1
+publish_to: none
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+  flutter: ">=1.17.0"
+
+dependencies:
+  objectbox: 4.3.0
+  path_provider: 2.1.5
+  lottie: 3.3.1
+  cached_network_image: 3.4.1
+  freezed_annotation: 3.1.0
+  flutter:
+    sdk: flutter
+  flutter_svg: 2.1.0
+  talker_dio_logger: 4.8.0
+  dio: 5.8.0+1
+  flutter_secure_storage: 9.2.4
+  share_plus: 11.0.0
+  connectivity_plus: 6.1.4
+  get_it: 8.0.3
+  equatable: 2.0.7
+  flutter_bloc: 9.1.1
+  url_launcher: 6.3.1
+  intl: 0.19.0
+  mask_text_input_formatter: 2.9.0
+  talker: 4.8.0
+  device_info_plus: 11.4.0
+  json_annotation: 4.9.0
+  flutter_screenutil: 5.9.3
+  auto_route: 10.1.0+1
+
+  network:
+    path: modules/network/
+  navigation:
+    path: modules/navigation
+  tokens: 
+    path: modules/tokens
+  home: 
+    path: ../home 
+  profile: 
+    path: ../profile
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: 2.5.4
+  flutter_lints: 5.0.0
+  flutter_gen_runner: 5.10.0
+
+flutter_gen:
+  fonts:
+    outputs:
+      package_parameter_enabled: true
+  assets:
+    outputs:
+      package_parameter_enabled: true
+      directory_path_enabled: true
+  output: lib/gen/
+  line_length: 80
+  integrations:
+    image: true
+    flutter_svg: true
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/fonts/
+    - assets/fonts/Urbanist/
+    - assets/icons/
+    - assets/icons/bold/
+    - assets/icons/broken/
+    - assets/icons/bulk/
+    - assets/icons/curved/
+    - assets/icons/two_tone/
+    - assets/icons/light/border/
+    - assets/icons/light/outline/
+    - assets/images/
+    - assets/icons/ui_elements/
+    - assets/animations/
+    - assets/images/products/
+
+  
+  fonts:
+    - family: Urbanist
+      fonts:
+        - asset: assets/fonts/Urbanist/Urbanist-Black.ttf
+        - asset: assets/fonts/Urbanist/Urbanist-ExtraBold.ttf
+        - asset: assets/fonts/Urbanist/Urbanist-Bold.ttf
+        - asset: assets/fonts/Urbanist/Urbanist-SemiBold.ttf
+        - asset: assets/fonts/Urbanist/Urbanist-Medium.ttf
+        - asset: assets/fonts/Urbanist/Urbanist-Regular.ttf
+        - asset: assets/fonts/Urbanist/Urbanist-Light.ttf
+        - asset: assets/fonts/Urbanist/Urbanist-ExtraLight.ttf
+        - asset: assets/fonts/Urbanist/Urbanist-Thin.ttf

@@ -1,0 +1,62 @@
+name: dmtt
+description: "A new Flutter project."
+publish_to: "none"
+version: 1.0.1+8
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+
+dependencies:
+  nepali_date_picker: ^6.0.2
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: 0.19.0
+
+  auto_route: 10.1.0+1
+  flutter_svg: 2.1.0
+  flutter_screenutil: 5.9.3
+  connectivity_plus: 6.1.4
+  calendar_date_picker2: 2.0.1
+
+
+  common_base:
+    path: modules/common_base
+  navigation:
+    path: modules/common_base/modules/navigation
+  network: 
+    path: modules/common_base/modules/network
+  auth:
+    path: modules/auth/
+  action_main:
+    path: modules/action_main/
+  home:
+    path: modules/home
+  orders:
+    path: modules/orders/
+  attendance: 
+    path: modules/attendance/
+  profile: 
+    path: modules/profile/
+
+
+dependency_overrides:
+  pub_updater: ^0.4.0
+  meta: 1.16.0
+  intl: 0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: 5.0.0
+  melos: 6.0.0
+  custom_lint: 0.8.0
+  dart_code_metrics_presets: 2.25.1
+  # dart_code_metrics:
+  #   git:
+  #     url: https://github.com/Javoh29/dart_code_metrics.git
+  #     ref: dev
+
+flutter:
+  uses-material-design: true

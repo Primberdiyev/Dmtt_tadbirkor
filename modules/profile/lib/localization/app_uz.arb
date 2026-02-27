@@ -1,0 +1,19 @@
+{
+    "profile":"Hisob",
+    "investments":"Investitsiyalar",
+    "electronicControl":"Elektron nazorat (Vazirlik)",
+    "productCertificates":"Mahsulot sertifikatlari",
+    "notifications":"Bildirishnomalar",
+    "security":"Xavfsizlik",
+    "applicationLanguage":"Ilova tili",
+    "nightMode":"Tungi rejim",
+    "logOut":"Chiqish",
+    "uzbekLanguage":"O’zbek (Lat)",
+    "leaveApp":"Ilovani tark etmoqchimisiz?",
+    "no":"Yo'q",
+    "yes":"Ha",
+    "uz":"UZ",
+    "update":"Yangilash",
+    "dataUpdated":"Ma'lumot yangilandi"
+    
+}

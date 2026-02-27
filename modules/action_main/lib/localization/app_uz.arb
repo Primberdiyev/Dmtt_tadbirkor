@@ -1,0 +1,10 @@
+{
+  "@@locale": "uz",
+  "main": "Asosiy",
+  "order": "Buyurtma",
+  "cart": "Savat",
+  "profile": "Hisob",
+  "recipe":"Taomnoma",
+  "attendance":"Davomat"
+
+}

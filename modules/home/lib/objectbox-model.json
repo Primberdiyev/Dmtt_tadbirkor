@@ -1,0 +1,153 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "4:1386193446993741215",
+      "lastPropertyId": "8:8174517029422267171",
+      "name": "ProductEntity",
+      "properties": [
+        {
+          "id": "1:3119266651079966111",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:4277154735714773231",
+          "name": "productId",
+          "type": 6
+        },
+        {
+          "id": "3:5316609240291934102",
+          "name": "imageUrl",
+          "type": 9
+        },
+        {
+          "id": "4:8498260804563199316",
+          "name": "name",
+          "type": 9
+        },
+        {
+          "id": "5:4084350718308357926",
+          "name": "price",
+          "type": 6
+        },
+        {
+          "id": "6:963015316299971830",
+          "name": "measure",
+          "type": 9
+        },
+        {
+          "id": "7:15278154496903755",
+          "name": "rank",
+          "type": 6
+        },
+        {
+          "id": "8:8174517029422267171",
+          "name": "count",
+          "type": 6
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "6:8660731177265474500",
+      "lastPropertyId": "11:7281243432412123110",
+      "name": "UserEntity",
+      "properties": [
+        {
+          "id": "1:7969010654908207945",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:4463494282865436947",
+          "name": "userId",
+          "type": 6
+        },
+        {
+          "id": "3:3811693556078892642",
+          "name": "firstName",
+          "type": 9
+        },
+        {
+          "id": "4:7402132117788873826",
+          "name": "lastName",
+          "type": 9
+        },
+        {
+          "id": "5:8022330760065446410",
+          "name": "dmtt",
+          "type": 9
+        },
+        {
+          "id": "6:3635090330205141240",
+          "name": "district",
+          "type": 9
+        },
+        {
+          "id": "7:974130082756884969",
+          "name": "imageUrl",
+          "type": 9
+        },
+        {
+          "id": "8:2140409117023656183",
+          "name": "phoneNumber",
+          "type": 9
+        },
+        {
+          "id": "9:2391346425781483488",
+          "name": "hasShortGroup",
+          "type": 1
+        },
+        {
+          "id": "11:7281243432412123110",
+          "name": "hasEmployeeAttendance",
+          "type": 1
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "6:8660731177265474500",
+  "lastIndexId": "0:0",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [
+    6645192016214391059,
+    8558272352557214015,
+    1289408497357312070,
+    9172354027912503306
+  ],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [
+    3581708836274461118,
+    3299604973596938864,
+    8378913700798918953,
+    5577943727616120270,
+    7373605390986969382,
+    9080362416979375491,
+    1140330483096715408,
+    4749302448593297098,
+    2147214612813624845,
+    1412116526820666192,
+    8722860759884791549,
+    1971526072984740522,
+    3535586606159081597,
+    2063828224519706978,
+    977092712121523646,
+    2152041601478153178,
+    7853456035521832385,
+    5295469812694810558,
+    3347138664963742674,
+    2543995136634454321,
+    7364493251082877225
+  ],
+  "retiredRelationUids": [],
+  "version": 1
+}

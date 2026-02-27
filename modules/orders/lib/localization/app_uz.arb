@@ -1,0 +1,21 @@
+{
+  "@@locale": "uz",
+  "order":"Buyurtma",
+  "done":"Bajarilgan",
+  "active":"Bajarilmoqda",
+  "rejected":"Bekor qilingan",
+  "errorOccurred":"Xatolik yuz berdi",
+  "complain":"Shikoyat qilish",
+  "details":"Tafsilotlar",
+  "refused":"Rad etilgan",
+  "productCount":"ta mahsulot |",
+  "supplier":"Yetkazib beruvchi",
+  "companyName":"Toshloq Tezkor Taminot MCHJ",
+  "deliver":"Muhammadqodir - +998 (90) 369-80-08",
+  "products":"Mahsulotlar",
+  "empty":"Bo'sh",
+  "noActiveOrders":"Ayni damda sizda faol buyurtmalar yo’q",
+  "noAcceptedOrders":"Ayni damda sizda bajarilgan buyurtmalar yo’q",
+  "noRejectedOrders":"Ayni damda sizda rad etilgan buyurtmalar yo’q"
+ 
+}

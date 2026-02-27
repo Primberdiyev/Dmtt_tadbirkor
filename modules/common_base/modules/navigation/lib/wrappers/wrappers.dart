@@ -1,0 +1,13 @@
+export 'attendance_page_wrapper.dart';
+export 'action_main_page_wrapper.dart';
+export 'home_page_wrapper.dart';
+export 'login_page_wrapper.dart';
+export 'login_type_page_wrapper.dart';
+export 'onboarding_page_wrapper.dart';
+export 'order_details_page_wrapper.dart';
+export 'orders_page_wrapper.dart';
+export 'profile_page_wrapper.dart';
+export 'recipe_page_wrapper.dart';
+export 'show_all_propducts_page_wrapper.dart';
+export 'splash_page_wrapper.dart';
+export 'welcome_page_wrapper.dart';

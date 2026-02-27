@@ -1,0 +1,46 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "dmtt",
+            "request": "launch",
+            "type": "dart",
+            
+        },
+        {
+            "name": "dmtt (profile mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "dmtt (release mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "common_base",
+            "cwd": "modules/common_base",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "common_base (profile mode)",
+            "cwd": "modules/common_base",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "common_base (release mode)",
+            "cwd": "modules/common_base",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+# melos_managed_dependency_overrides: auth,common_base,navigation,network,tokens,home,attendance,orders,profile,recipe
+dependency_overrides:
+  attendance:
+    path: ../attendance
+  auth:
+    path: ../auth
+  common_base:
+    path: ../common_base
+  home:
+    path: ../home
+  navigation:
+    path: ../common_base/modules/navigation
+  network:
+    path: ../common_base/modules/network
+  orders:
+    path: ../orders
+  profile:
+    path: ../profile
+  recipe:
+    path: ../recipe
+  tokens:
+    path: ../common_base/modules/tokens
